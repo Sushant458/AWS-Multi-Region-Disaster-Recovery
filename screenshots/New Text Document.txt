@@ -1,0 +1,4 @@
+Disaster Recovery Test
+Source Region: Mumbai
+Destination Region: Singapore
+Replication Test: Successful
